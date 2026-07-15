@@ -1,0 +1,28 @@
+[
+  {
+    "id": "UTB-20260714-FAAIP",
+    "createdAt": "2026-07-14T14:30:58.360Z",
+    "status": "new",
+    "customerName": "やすお",
+    "phone": "08012345678",
+    "email": "",
+    "clubCount": 6,
+    "preferredDate": "2026-07-15",
+    "preferredTime": "いつでも",
+    "notes": "",
+    "items": [
+      {
+        "id": "cp2-wrap",
+        "name": "CP2 Wrap",
+        "color": "ネイビー",
+        "size": "ソフト",
+        "unitPrice": 2200,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 2200,
+    "workFee": 1980,
+    "totalEstimate": 4180,
+    "payment": "店頭決済"
+  }
+]

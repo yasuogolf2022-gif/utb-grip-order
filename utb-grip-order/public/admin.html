@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UTB注文管理</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Staff Console</p>
+        <h1>注文管理</h1>
+      </div>
+      <a class="admin-link" href="./">注文画面</a>
+    </header>
+
+    <main>
+      <section class="admin-actions">
+        <button id="refreshButton">更新</button>
+        <button id="csvButton">CSV出力</button>
+      </section>
+      <section id="orders" class="orders"></section>
+    </main>
+
+    <script src="./admin.js"></script>
+  </body>
+</html>

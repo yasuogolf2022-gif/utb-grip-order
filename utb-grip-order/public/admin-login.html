@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UTB Staff Login</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-box">
+      <p class="eyebrow">Staff Console</p>
+      <h1>&#24215;&#33303;&#29992;&#12525;&#12464;&#12452;&#12531;</h1>
+      <p class="note">&#27880;&#25991;&#31649;&#29702;&#30011;&#38754;&#12395;&#20837;&#12427;&#12383;&#12417;&#12398;&#12497;&#12473;&#12527;&#12540;&#12489;&#12434;&#20837;&#21147;&#12375;&#12390;&#12367;&#12384;&#12373;&#12356;&#12290;</p>
+      <form id="loginForm" class="auth-form">
+        <label>&#31649;&#29702;&#12497;&#12473;&#12527;&#12540;&#12489;
+          <input name="password" type="password" autocomplete="current-password" required />
+        </label>
+        <button class="submit-button" type="submit">&#31649;&#29702;&#30011;&#38754;&#12408;</button>
+      </form>
+      <div id="message" class="message" role="status"></div>
+    </main>
+    <script>
+      document.querySelector("#loginForm").addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const message = document.querySelector("#message");
+        const password = new FormData(event.currentTarget).get("password");
+        const response = await fetch("/api/admin-login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ password }),
+        });
+        if (response.ok) {
+          location.href = "/admin.html";
+        } else {
+          message.className = "message error";
+          message.textContent = "パスワードが違います。";
+        }
+      });
+    </script>
+  </body>
+</html>

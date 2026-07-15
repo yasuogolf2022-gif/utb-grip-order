@@ -1,0 +1,5 @@
+{
+  "memberPassword": "utb-member",
+  "adminPassword": "utb-admin",
+  "sessionSecret": "change-this-secret"
+}

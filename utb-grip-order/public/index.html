@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UTB Golf Studio Grip Order</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">UTB Golf Studio</p>
+        <h1>&#12464;&#12522;&#12483;&#12503;&#20132;&#25563; &#20107;&#21069;&#27880;&#25991;</h1>
+      </div>
+      <a class="admin-link" href="./admin.html">&#24215;&#33303;&#29992;</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p>&#12473;&#12510;&#12507;&#12391;&#36984;&#12435;&#12391;&#12289;&#24215;&#38957;&#12391;&#20132;&#25563;&#12539;&#12362;&#25903;&#25173;&#12356;&#12290;</p>
+          <strong>&#22312;&#24235;&#30906;&#35469;&#24460;&#12289;&#12473;&#12479;&#12483;&#12501;&#12363;&#12425;&#21463;&#20184;&#36899;&#32097;&#12375;&#12414;&#12377;&#12290;</strong>
+        </div>
+        <div class="club-visual" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="filter">
+        <button class="chip active" data-filter="all">&#12377;&#12409;&#12390;</button>
+        <button class="chip" data-filter="golf-pride">&#12468;&#12523;&#12501;&#12503;&#12521;&#12452;&#12489;</button>
+        <button class="chip" data-filter="no1">NO1&#12464;&#12522;&#12483;&#12503;</button>
+        <button class="chip" data-filter="lamkin">&#12521;&#12512;&#12461;&#12531;</button>
+        <button class="chip" data-filter="iomic">&#12452;&#12458;&#12511;&#12483;&#12463;</button>
+        <button class="chip" data-filter="elite">&#12456;&#12522;&#12540;&#12488;&#12464;&#12522;&#12483;&#12503;</button>
+        <button class="chip" data-filter="putter">&#12497;&#12479;&#12540;&#12464;&#12522;&#12483;&#12503;</button>
+      </section>
+
+      <section class="layout">
+        <div>
+          <h2>&#12464;&#12522;&#12483;&#12503;&#12513;&#12491;&#12517;&#12540;</h2>
+          <div id="productGrid" class="product-grid"></div>
+        </div>
+
+        <aside class="order-panel">
+          <h2>&#27880;&#25991;&#20869;&#23481;</h2>
+          <div id="cartList" class="cart-list empty">&#12414;&#12384;&#36984;&#25246;&#12373;&#12428;&#12390;&#12356;&#12414;&#12379;&#12435;</div>
+          <dl class="totals">
+            <div><dt>&#12464;&#12522;&#12483;&#12503;&#20195;</dt><dd id="subtotal">&#165;0</dd></div>
+            <div><dt>&#20132;&#25563;&#24037;&#36035;&#30446;&#23433;</dt><dd id="workFee">&#165;0</dd></div>
+            <div class="total"><dt>&#21512;&#35336;&#30446;&#23433;</dt><dd id="total">&#165;0</dd></div>
+          </dl>
+          <p class="note">&#37329;&#38989;&#12399;&#30446;&#23433;&#12391;&#12377;&#12290;&#12362;&#25903;&#25173;&#12356;&#12399;&#24215;&#38957;&#12391;&#34892;&#12356;&#12414;&#12377;&#12290;&#12464;&#12522;&#12483;&#12503;&#12398;&#12415;&#12398;&#36009;&#22770;&#12399;&#33268;&#12375;&#12363;&#12397;&#12414;&#12377;&#12290;</p>
+        </aside>
+      </section>
+
+      <section class="form-section">
+        <h2>&#12362;&#23458;&#27096;&#24773;&#22577;</h2>
+        <form id="orderForm">
+          <label>&#12362;&#21517;&#21069;
+            <input name="customerName" autocomplete="name" required />
+          </label>
+          <label>&#38651;&#35441;&#30058;&#21495;
+            <input name="phone" inputmode="tel" autocomplete="tel" required />
+          </label>
+          <label>&#12513;&#12540;&#12523;&#12450;&#12489;&#12524;&#12473; &#20219;&#24847;
+            <input name="email" type="email" autocomplete="email" />
+          </label>
+          <label>&#20132;&#25563;&#26412;&#25968;
+            <input name="clubCount" type="number" min="1" max="14" value="6" required />
+          </label>
+          <label>&#27880;&#25991;&#20104;&#23450;
+            <select name="orderTiming" required>
+              <option value="next15">&#30452;&#36817;&#12398;15&#26085;&#30330;&#27880;</option>
+              <option value="asap">&#26368;&#30701;&#24076;&#26395;</option>
+            </select>
+          </label>
+          <label>&#24076;&#26395;&#36899;&#32097;&#26178;&#38291;&#24111;
+            <select name="preferredTime">
+              <option>&#12356;&#12388;&#12391;&#12418;</option>
+              <option>&#21320;&#21069;</option>
+              <option>&#21320;&#24460;</option>
+              <option>&#22805;&#26041;&#20197;&#38477;</option>
+            </select>
+          </label>
+          <p class="wide note">&#30330;&#27880;&#12399;&#27598;&#26376;15&#26085;&#12398;&#12415;&#12391;&#12377;&#12290;&#26368;&#30701;&#24076;&#26395;&#12398;&#22580;&#21512;&#12399;&#12289;&#12473;&#12479;&#12483;&#12501;&#12364;&#30906;&#35469;&#24460;&#12395;&#21487;&#33021;&#12394;&#26085;&#31243;&#12434;&#12372;&#36899;&#32097;&#12375;&#12414;&#12377;&#12290;&#12464;&#12522;&#12483;&#12503;&#12398;&#12415;&#12398;&#36009;&#22770;&#12399;&#33268;&#12375;&#12363;&#12397;&#12414;&#12377;&#12290;</p>
+          <label class="wide">&#20633;&#32771; &#20219;&#24847;
+            <textarea name="notes" rows="4" placeholder="&#21491;&#25163;&#12384;&#12369;&#22826;&#12417;&#12289;&#12496;&#12483;&#12463;&#12521;&#12452;&#12531;&#26377;&#28961;&#12398;&#24076;&#26395;&#12394;&#12393;"></textarea>
+          </label>
+          <button class="submit-button" type="submit">&#27880;&#25991;&#12434;&#36865;&#20449;&#12377;&#12427;</button>
+        </form>
+        <div id="message" class="message" role="status"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
